@@ -20,7 +20,7 @@ Coding is probably my favorite thing. If you have anything else you want to know
             flex-wrap: nowrap; overflow-x: auto; padding: 0 10px; margin-bottom: 20px;">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=nursery42&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=86400" 
        style="height: 100%; width: 40%; flex-shrink: 0; object-fit: contain;"/> <!-- 高度占满行高，比例不变 -->
-  <img src="https://streak-stats.demolab.com?user=nursery42&theme=dark&hide_border=true&short_numbers=true&hide_border=true&cache_seconds=86400" 
+  <img src="https://streak-stats.demolab.com?user=nursery42&theme=dark&hide_border=true&short_numbers=true&hide_border=true" 
        style="height: 100%; width: 40%; flex-shrink: 0; object-fit: contain;"/>
 </div>
 <!--
