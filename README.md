@@ -1,5 +1,3 @@
-[![GitHub Roast 评分徽章](https://ghfind.com/api/badge/nursery42)](https://ghfind.com/u/nursery42?ref=badge)
-
 ### Hi there 👋
 [About Me](https://pumiao.notion.site/)
 
