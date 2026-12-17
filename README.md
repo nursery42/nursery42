@@ -8,6 +8,6 @@ Previously, I worked on the evaluation of the LongCat series at Meituan's M17 Te
 
 I received my Master's degree from the School of Artificial Intelligence, University of Chinese Academy of Sciences, in June 2021. During my graduate studies, I conducted research on natural language processing at the State Key Laboratory of Management and Control for Complex Systems, Institute of Automation, Chinese Academy of Sciences, under the supervision of Prof. Xiaolong Zheng.
 
-Coding is probably my favorite thing. Feel free to reach out via [email](mailto:pu.miao@foxmail.com).
+Coding was probably my favorite thing to do — at least before coding agents came along. Feel free to reach out via [email](mailto:pu.miao@foxmail.com).
 
 🏠 [Homepage](https://nursery42.github.io/) · 📝 [Notion](https://pumiao.notion.site/) · 📧 [Email](mailto:pu.miao@foxmail.com)
